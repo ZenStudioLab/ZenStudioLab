@@ -16,7 +16,6 @@
 ## Current Projects
 
 - ☯️ **[Zen Virtual Piano](https://zenpiano.art/)** — The Ultimate Online Piano Simulator. Full 61-Key QWERTY Keyboard, Low-Latency Audio, 10+ Instruments, Recording, and Sheet Music Practice.
-- 📊 **[Zen Analytics Pixel Tracker](https://www.zenanalytics.online/)** — Omni pixel tracker, debugging 20+ analytics(Google Tag Manager dataLayer, Google analytics, FB, TW, TT+). Inspect events, capture sessions & export
 - 🪙 **[Crypto Pulse](https://get-crypto-pulse.web.app/)** — Track 3000+ cryptocurrencies and gold prices instantly. Get real-time access to Bitcoin, Ethereum, Solana, and more. Monitor market sentiment with the Fear & Greed Index, all from your browser toolbar.
 - 🎨 **[mui-theme-collection](https://github.com/ZenStudioLab/mui-theme-collection)** — A curated collection of highly customizable Material UI themes for modern web applications.
 - 🧠 **[skills](https://github.com/ZenStudioLab/skills)** — Centralized repository for defining and deploying specialized AI agent skills.
