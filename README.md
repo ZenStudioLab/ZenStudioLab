@@ -1,6 +1,6 @@
 # Hi, I'm Toan 👋
 
-📍 **Fullstack MERN Engineer**, **Vietnam** | 🚀 **Creator, Builder @ ZenStudioLab** | 🌏 **Remote - Contractor at Nextfaze.ai and FSG.com**
+📍 **Fullstack MERN Engineer**, **Vietnam** | 🚀 **Founder of [Zen Music](https://zenpiano.art/)** | 🌏 **Remote - Contractor at Nextfaze.ai and FSG.com**
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -15,7 +15,7 @@
 
 ## Current Projects
 
-- ☯️ **[Zen Virtual Piano](https://zenpiano.art/)** — The Ultimate Online Piano Simulator. Full 61-Key QWERTY Keyboard, Low-Latency Audio, 10+ Instruments, Recording, and Sheet Music Practice.
+- ☯️ **[Zen Virtual Piano](https://zenpiano.art/)** — Three music apps that each work on their own: Play (a 61-key virtual piano on the web, as a Chrome extension and as a desktop app), Library (2,000+ Virtual Piano sheets) and Convert (MIDI files to playable notation in the browser).
 - 🪙 **[Crypto Pulse](https://get-crypto-pulse.web.app/)** — Track 3000+ cryptocurrencies and gold prices instantly. Get real-time access to Bitcoin, Ethereum, Solana, and more. Monitor market sentiment with the Fear & Greed Index, all from your browser toolbar.
 - 🎨 **[mui-theme-collection](https://github.com/ZenStudioLab/mui-theme-collection)** — A curated collection of highly customizable Material UI themes for modern web applications.
 - 🧠 **[skills](https://github.com/ZenStudioLab/skills)** — Centralized repository for defining and deploying specialized AI agent skills.
